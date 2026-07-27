@@ -1,0 +1,211 @@
+/* Variables de color */
+:root {
+    --nav-earth-sand: #D8C3A1;
+    --nav-earth-beige: #E7D8C4;
+    --nav-earth-clay: #CFAE8D;
+    --nav-bg: var(--nav-earth-beige);
+}
+
+.fade-in {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+}
+
+.fade-in.visible {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+.logo {
+    transition: transform 0.3s cubic-bezier(.4, 0, .2, 1);
+}
+.logo:hover {
+    transform: scale(1.12) rotate(-4deg);
+}
+
+nav ul li a {
+    position: relative;
+    overflow: hidden;
+}
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 100%;
+    height: 2px;
+    background: #7C3AED;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s cubic-bezier(.4, 0, .2, 1);
+}
+nav ul li a:hover::after {
+    transform: scaleX(1);
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:
+        linear-gradient(rgba(10, 10, 10, 0.78), rgba(10, 10, 10, 0.78)),
+        url('https://www.shutterstock.com/image-photo/cello-background-copy-space-music-600nw-2573939489.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #f1ebeb;
+}
+
+nav {
+    background: var(--nav-bg);
+    color: #fff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 72px;
+    width: 72px;
+    min-width: 72px;
+    margin-left: 2rem;
+    margin-right: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.brand-name {
+    color: #111;
+    font-weight: bold;
+    font-size: 1.1rem;
+    font-style: italic;
+    text-decoration: underline;
+    font-family: 'Swift', 'Times New Roman', serif;
+    margin-right: 1.5rem;
+    white-space: nowrap;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+}
+nav ul li {
+    margin: 0 2rem;
+}
+nav ul li a {
+    color: #080808;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.3rem;
+    transition: color 0.2s;
+}
+nav ul li a:hover {
+    color: #7C3AED;
+}
+
+.hero {
+    background: transparent;
+    color: #fff;
+    text-align: center;
+    padding: 4rem 1rem 3rem 1rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+}
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+}
+
+section {
+    max-width: 900px;
+    margin: 0 auto;
+    background: transparent;
+    border-radius: 10px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    padding: 2rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+section h2 {
+    color: #F5F5DC;
+    margin-top: 0;
+}
+
+.bienvenida {
+    gap: 0;
+    background: transparent;
+    text-align: center;
+    border-bottom: 1px solid #ffe0b2;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.bienvenida h1 {
+    margin: 0 0 20px 0;
+    color: #F5F5DC;
+    font-size: 2.5rem;
+}
+.bienvenida p {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #fff;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+footer p {
+    text-align: center;
+    color: #fff;
+    padding: 1rem;
+}
+
+@media (max-width: 600px) {
+    body {
+        background-attachment: scroll;
+    }
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0.75rem 0;
+    }
+    .logo {
+        margin-left: 0.5rem;
+        margin-right: 0.75rem;
+        height: 56px;
+        width: 56px;
+        min-width: 56px;
+    }
+    .brand-name {
+        margin-right: 0;
+        margin-bottom: 0.5rem;
+        width: 100%;
+        text-align: center;
+    }
+    nav ul {
+        flex-direction: column;
+    }
+    nav ul li {
+        margin: 0.5rem 0;
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+}

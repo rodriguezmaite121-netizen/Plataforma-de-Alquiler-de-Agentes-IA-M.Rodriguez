@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <style>
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+    <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Person",
+                "name": "Valentina Rodriguez",
+                "description": "Mujer de 35 años, origen uruguayo, compositora y música. Estudió en la Universidad de Música en Uruguay y complementó su formación en el extranjero (Italia, Francia, Alemania, Suecia).",
+                "nationality": "Uruguaya",
+                "jobTitle": "Compositora y música",
+                "alumniOf": [
+                    {
+                        "@type": "CollegeOrUniversity",
+                        "name": "Universidad de Música del Uruguay"
+                    },
+                    {
+                        "@type": "CollegeOrUniversity",
+                        "name": "Conservatorios de Italia, Francia, Alemania y Suecia"
+                    }
+                ],
+                "sameAs": [
+                    "https://twitter.com/valentina.music",
+                    "https://instagram.com/valentina.rodriguez",
+                    "https://facebook.com/valentina.rodriguez.uy"
+                ]
+            }
+            </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Artista</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="sr-only" aria-hidden="false">Fondo artístico con imagen de un violonchelo en tonos cálidos, evocando un
+        ambiente musical elegante.</div>
+    <header>
+        <nav aria-label="Navegación principal">
+            <div class="logo">
+                <!-- Logo SVG -->
+                <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    role="img" aria-label="Logo Valentina Rodríguez">
+                    <title>Logo Valentina Rodríguez</title>
+                    <rect x="0" y="0" width="72" height="72" rx="18" fill="#111" />
+                    <!-- Letra V separada -->
+                    <path d="M18 18 L30 54 L42 18" stroke="#fff" stroke-width="7" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path d="M18 18 L30 54 L42 18" stroke="#F5F5DC" stroke-width="4" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <!-- Letra R separada -->
+                    <path d="M48 18 Q58 18 58 32 Q58 44 48 44 L42 44 L58 54" stroke="#fff" stroke-width="7"
+                        stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                    <path d="M48 18 Q58 18 58 32 Q58 44 48 44 L42 44 L58 54" stroke="#F5F5DC" stroke-width="4"
+                        stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                </svg>
+            </div>
+            <span class="brand-name">Valentina Rodriguez</span>
+            <ul>
+                <li><a href="#sobre-mi" aria-label="Ir a la sección Sobre Mi">Sobre Mi</a></li>
+                <li><a href="#trayectoria" aria-label="Ir a la sección Trayectoria">Trayectoria</a></li>
+                <li><a href="#proximas" aria-label="Ir a la sección Próximas Presentaciones">Próximas Presentaciones</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="bienvenida fade-in"
+            style="background:transparent; text-align:center; border-bottom:1px solid #ffe0b2; min-height:100vh; display:flex; flex-direction:column; justify-content:center;">
+            <h1 style="color:#F5F5DC; font-size:2.5rem;">¡Bienvenido a mi web oficial!</h1>
+            <p style="font-size:1.2rem; color:#fff; max-width:600px; margin:0 auto;">Soy Valentina Rodríguez y aquí
+                comparto contigo mi historia, mi trayectoria y los próximos eventos donde podrás disfrutar de mi música
+                en vivo. ¡Gracias por acompañarme en este viaje artístico!</p>
+        </section>
+        </section>
+        <div class="hero fade-in">
+            <h2>Valentina Rodríguez</h2>
+            <p>¡Descubre mi historia, trayectoria y próximos shows!</p>
+        </div>
+        <section id="sobre-mi" class="fade-in">
+            <h2>Sobre Mi</h2>
+            <p>Soy un artista apasionado por la música y el arte, con años de experiencia en escenarios nacionales e
+                internacionales. Mi objetivo es conectar con el público a través de cada presentación y compartir
+                emociones únicas.</p>
+        </section>
+        <section id="trayectoria" class="fade-in">
+            <h2>Trayectoria</h2>
+            <ul>
+                <li>Álbum debut lanzado en 2015</li>
+                <li>Gira internacional en 2018</li>
+                <li>Colaboraciones con reconocidos artistas</li>
+                <li>Premios y reconocimientos en la industria musical</li>
+            </ul>
+        </section>
+        <section id="proximas" class="fade-in">
+            <h2>Próximas Presentaciones</h2>
+            <ul>
+                <li>15 de junio 2026 - Teatro Principal, Madrid</li>
+                <li>22 de julio 2026 - Auditorio Nacional, Ciudad de México</li>
+                <li>5 de agosto 2026 - Luna Park, Buenos Aires</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p style="text-align:center; color:#fff; padding:1rem;">&copy; 2026 Valentina Rodríguez. Todos los derechos
+            reservados.</p>
+    </footer>
+</body>
+
+</html>
